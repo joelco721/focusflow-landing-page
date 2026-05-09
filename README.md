@@ -105,9 +105,3 @@ The current version is functional and visually polished, but I plan to keep impr
 - Improve performance and image optimization
 - Add more detailed documentation
 
-## How to Run Locally
-
-You can open the project directly by double-clicking:
-
-```text
-index.html
